@@ -1,0 +1,31 @@
+name: Film my projects
+
+on:
+  schedule:
+    - cron: "30 1 * * 1" # Mondays, 7:00 in India
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["darkroom/**", ".github/workflows/darkroom.yml"]
+
+permissions:
+  contents: write
+
+concurrency: darkroom
+
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: npm run darkroom
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: sh darkroom/publish.sh "github-actions[bot]" "41898282+github-actions[bot]@users.noreply.github.com"
