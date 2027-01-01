@@ -18,6 +18,7 @@ const FPS = 10;
 const SCENES = {
   vuelta: ["#showExample"],
   barrio: ["text=Someone broke into my account"],
+  ML_Project: [".beds label:last-child", "#size", "#age"], // more rooms, bigger, older
 };
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
