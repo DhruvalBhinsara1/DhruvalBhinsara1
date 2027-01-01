@@ -34,11 +34,11 @@ Where is your scholarship stuck? Free NSP status helper with follow-up letters, 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://house-predictor.ai-mcp-server.workers.dev"><img src="https://raw.githubusercontent.com/DhruvalBhinsara1/DhruvalBhinsara1/prints/ML_Project.gif" width="100%" alt="A short film of ML Project"></a>
+<a href="https://house-predictor.ai-mcp-server.workers.dev"><img src="https://raw.githubusercontent.com/DhruvalBhinsara1/DhruvalBhinsara1/prints/ML_Project.gif" width="100%" alt="A short film of House Predictor"></a>
 
-**3. [ML Project](https://house-predictor.ai-mcp-server.workers.dev)**<br>
-A comprehensive machine learning system in R with an interactive Flask web application for real estate market analysis<br>
-<sub>[Open it](https://house-predictor.ai-mcp-server.workers.dev) · [Code](https://github.com/DhruvalBhinsara1/ML_Project) · Circled for a live site, tests and 36 commits</sub>
+**3. [House Predictor](https://house-predictor.ai-mcp-server.workers.dev)**<br>
+Change a home and watch its price change. Four machine learning models trained in R, running in your browser<br>
+<sub>[Open it](https://house-predictor.ai-mcp-server.workers.dev) · [Code](https://github.com/DhruvalBhinsara1/ML_Project) · Circled for a live site, tests and 37 commits</sub>
 
 </td>
 </tr>
@@ -95,8 +95,8 @@ Every Monday it reads all my public repos, opens each live site to check it work
 | :- | :- | -: | -: | -: | -: | -: | -: | -: | -: | -: |
 | 1 | [CiteSlip](https://github.com/DhruvalBhinsara1/citeslip) | 25 | 19 | 20 | 10 | 10 | 10 | 5 | 0 | **99** |
 | 2 | [FileKahan](https://github.com/DhruvalBhinsara1/filekahan) | 25 | 20 | 19 | 10 | 10 | 10 | 5 | 0 | **99** |
+| 3 | [House Predictor](https://github.com/DhruvalBhinsara1/ML_Project) | 25 | 20 | 20 | 10 | 10 | 0 | 5 | 0 | **90** |
 | 4 | [Vuelta](https://github.com/DhruvalBhinsara1/vuelta) | 25 | 18 | 19 | 10 | 10 | 0 | 5 | 2 | **89** |
-| 3 | [ML Project](https://github.com/DhruvalBhinsara1/ML_Project) | 25 | 20 | 20 | 10 | 10 | 0 | 0 | 0 | **85** |
 | 6 | [Barrio](https://github.com/DhruvalBhinsara1/barrio) | 25 | 8 | 19 | 10 | 10 | 0 | 5 | 0 | **77** |
 | 5 | [NexaBrew](https://github.com/DhruvalBhinsara1/NexaBrew) | 25 | 20 | 9 | 0 | 10 | 0 | 0 | 2 | **66** |
 | 7 | [FasalVaidya](https://github.com/DhruvalBhinsara1/FasalVaidya) | 0 | 20 | 3 | 10 | 10 | 0 | 5 | 4 | **52** |
